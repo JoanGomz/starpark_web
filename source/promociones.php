@@ -5,12 +5,11 @@ $use_carouselParque = true; // Se eliminó la duplicación
 include_once '../includes/head.php';
 
 $medios_promociones = [
-    'https://s3.amazonaws.com/awslegalspoon/Eventrix/invoices/1793900002_PROMO1.jpg',
-    'https://s3.amazonaws.com/awslegalspoon/Eventrix/invoices/1793901155_PROMO2.jpg',
-    'https://s3.amazonaws.com/awslegalspoon/Eventrix/invoices/1793900622_PROMO3.jpg',
-    'https://s3.amazonaws.com/awslegalspoon/Eventrix/invoices/1793900651_item_6aecc06b9a3e6.jpg',
-    'https://s3.amazonaws.com/awslegalspoon/Eventrix/invoices/1793900679_item_6aecc08751451.jpg',
-    'https://s3.amazonaws.com/awslegalspoon/Eventrix/invoices/1793901172_item_6aecc274396ef.jpg'
+    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1795793199_VARIOS.jpg',
+    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1795793218_SUPER-DIVERSION.jpg',
+    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1795793237_PORTAL-MAGICO.jpg',
+    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1795793271_GORRO-NAVIDE%C3%91O.jpg',
+    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1795793290_GARRA.jpg',
 ];
 ?>
 <style>
@@ -377,7 +376,7 @@ $medios_promociones = [
             <div class="promo-carousel-container">
 
                 <!-- Sanitización correcta del JSON mediante htmlspecialchars -->
-                <div style="position:relative; top:3rem;" class="galeria-container-promo"
+                <div style="position:relative; top:2rem;" class="galeria-container-promo"
                     data-imagenes="<?php echo htmlspecialchars(json_encode($medios_promociones), ENT_QUOTES, 'UTF-8'); ?>">
                     <article class="promo-carousel">
 
