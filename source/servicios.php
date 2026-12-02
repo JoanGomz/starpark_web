@@ -25,7 +25,7 @@ $fotos = [
     <article class="servicios-content">
         <!-- Título principal -->
         <div class="title-servicios">
-            <img src="../images/fotos/servicios/imagenes/servicios.png" alt="Nuestros Servicios">
+            <img src="https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1796143851_FIESTAS.png" alt="Nuestros Servicios">
         </div>
 
         <!-- Grid de servicios -->

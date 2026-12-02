@@ -7,7 +7,7 @@
     <div class="opciones">
         <h3 class="direeciones"><a class="desktop-nav-header" href="<?php echo SITE_URL; ?>index.php">INICIO</a></h3>
         <h3 class="direeciones"><a class="desktop-nav-header" href="<?php echo SITE_URL; ?>parques.php">PARQUES</a></h3>
-        <h3 class="direeciones"><a class="desktop-nav-header" href="<?php echo SITE_URL; ?>servicios.php">SERVICIOS</a>
+        <h3 class="direeciones"><a class="desktop-nav-header" href="<?php echo SITE_URL; ?>servicios.php">FIESTAS</a>
         </h3>
         <h3 class="direeciones"><a class="desktop-nav-header" href="<?php echo SITE_URL; ?>contacto.php">CONTACTO</a>
         </h3>
