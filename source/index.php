@@ -7,19 +7,19 @@ $use_carousel = true;
 include_once '../includes/head.php';
 ?>
 <div class="fondo-header">
-  <img src="<?php echo SITE_URL; ?>images/fotos/Home/imagenes/fondo.png" alt="fondo">
+  <img src="<?php echo SITE_URL; ?>images/fotos/Home/imagenes/fondo.webp" alt="fondo">
   <div class=" social-media">
     <a href="https://www.facebook.com/starparkco" target="_blank"><img
-        src="<?php echo SITE_URL; ?>/images/fotos/Home/Botones/facebook.png" alt="Facebook"></a>
+        src="<?php echo SITE_URL; ?>/images/fotos/Home/Botones/facebook.webp" alt="Facebook"></a>
     <a href="https://www.instagram.com/starparkco/?hl=es-la" target="_blank"><img
-        src="<?php echo SITE_URL; ?>/images/fotos/Home/Botones/instagram.png" alt="Instagram"></a>
+        src="<?php echo SITE_URL; ?>/images/fotos/Home/Botones/instagram.webp" alt="Instagram"></a>
     <a href="http://tiktok.com/@starparkco?lang=es" target="_blank"><img
-        src="<?php echo SITE_URL; ?>/images/fotos/Home/Botones/tiktok.png" alt="TikTok"></a>
+        src="<?php echo SITE_URL; ?>/images/fotos/Home/Botones/tiktok.webp" alt="TikTok"></a>
   </div>
 </div>
 <div class="inicio-video-container">
   <video autoplay loop muted playsinline>
-    <source src="../images/videoprincipal.mp4" type="video/mp4" />
+    <source src="<?php echo SITE_URL; ?>/images/videoprincipal.mp4" type="video/mp4" />
   </video>
 </div>
 <header class="background-header">
@@ -27,29 +27,29 @@ include_once '../includes/head.php';
 
   <!-- LOGO -->
   <div class="logo-container">
-    <img src="/images/fotos/Home/Botones/Starpark.png" alt="Logo StarPark">
+    <img src="images/fotos/Home/Botones/Starpark.webp" alt="Logo StarPark">
   </div>
 
   <!-- BOTONES -->
   <nav class="nav-container">
     <div class="boton-izquierdo">
       <a href="../parques.php">
-        <img src="../images/fotos/Home/Botones/parques.png" alt="Botón Parques">
+        <img src="images/fotos/Home/Botones/parques.webp" alt="Botón Parques">
       </a>
     </div>
     <div class="button-center">
       <a href="../servicios.php">
-        <img src="../images/fotos/Home/Botones/fiestas.png" alt="Botón Servicos">
+        <img src="images/fotos/Home/Botones/fiestas.webp" alt="Botón Servicos">
       </a>
     </div>
     <div class="boton-derecho">
       <a href="../contacto.php">
-        <img src="../images/fotos/Home/Botones/Contacto.png" alt="Botón Contacto">
+        <img src="images/fotos/Home/Botones/Contacto.webp" alt="Botón Contacto">
       </a>
     </div>
     <div class="boton-derecho-1">
       <a href="../promociones.php">
-        <img src="../images/fotos/Home/Botones/promociones.png" alt="Botón Servicos">
+        <img src="images/fotos/Home/Botones/promociones.webp" alt="Botón Servicos">
       </a>
     </div>
   </nav>
@@ -59,7 +59,7 @@ include_once '../includes/head.php';
 <!-- Carrusel -->
 <main class="carousel-container">
   <div  class="title-novedades">
-    <img  src="../images/fotos/Home/Botones/Novedades.png" alt="Novedades">
+    <img  src="images/fotos/Home/Botones/Novedades.webp" alt="Novedades">
   </div>
 
   <div class="carousel">
@@ -69,11 +69,11 @@ include_once '../includes/head.php';
 
     <div class="carousel-controls">
       <button class="carousel-prev" aria-label="Anterior">
-        <img src="../images/fotos/Home/Botones/izquierda.png" alt="Izquierda">
+        <img src="images/fotos/Home/Botones/izquierda.webp" alt="Izquierda">
       </button>
       <div class="carousel-indicators"></div>
       <button class="carousel-next" aria-label="Siguiente">
-        <img src="../images/fotos/Home/Botones/derecha.png" alt="Derecha">
+        <img src="images/fotos/Home/Botones/derecha.webp" alt="Derecha">
       </button>
     </div>
   </div>
@@ -81,7 +81,7 @@ include_once '../includes/head.php';
   <!-- Sedes -->
   <div class="sedes">
     <div style="width:100%;">
-      <img src="../images/fotos/Home/imagenes/nuestras_sedes.png" alt="Nuestras sedes">
+      <img src="images/fotos/Home/imagenes/nuestras_sedes.webp" alt="Nuestras sedes">
     </div>
     <div class="mapa">
       <iframe
@@ -92,7 +92,7 @@ include_once '../includes/head.php';
     </div>
   </div>
   </div>
-  <img class="footer_2"  src="../images/fotos/Home/imagenes/Footer2.png" alt="footer superior">
+  <img class="footer_2"  src="images/fotos/Home/imagenes/Footer2.webp" alt="footer superior">
 </main>
 
 

@@ -365,7 +365,7 @@ $medios_promociones = [
     <article class="promociones-content">
         <!-- Título principal -->
         <div class="title-promociones">
-            <img src="../images/fotos/promociones/imagenes/promociones.png" alt="Nuestras promociones">
+            <img src="images/fotos/promociones/imagenes/promociones.webp" alt="Nuestras promociones">
         </div>
 
         <div class="content" style="justify-content: center; display: flex; position: relative;">
@@ -386,13 +386,13 @@ $medios_promociones = [
                         <!-- Botones e Indicadores agrupados abajo -->
                         <div class="carousel-controls">
                             <button class="carousel-prev-promo" aria-label="Anterior">
-                                <img src="./images/fotos/promociones/imagenes/izq.png" alt="Anterior">
+                                <img src="./images/fotos/promociones/imagenes/izq.webp" alt="Anterior">
                             </button>
 
                             <div class="carousel-indicators-promo"></div>
 
                             <button class="carousel-next-promo" aria-label="Siguiente">
-                                <img src="./images/fotos/promociones/imagenes/der.png" alt="Siguiente">
+                                <img src="./images/fotos/promociones/imagenes/der.webp" alt="Siguiente">
                             </button>
                         </div>
 
@@ -404,11 +404,11 @@ $medios_promociones = [
 
         <!-- Llamado a la acción -->
         <div class="boton-centro">
-            <img src="../images/fotos/promociones/imagenes/centro.png" alt="Nuestras promociones">
+            <img src="images/fotos/promociones/imagenes/centro.webp" alt="Nuestras promociones">
         </div>
 
         <div class="fooder-promo">
-            <img src="../images/fotos/Home/imagenes/Footer2.png" alt="Decoración de fondo">
+            <img src="images/fotos/Home/imagenes/Footer2.webp" alt="Decoración de fondo">
         </div>
 
     </article>

@@ -1,7 +1,10 @@
 <?php
 // Configuraciones generales del sitio
 define('SITE_NAME', 'StarPark');
+// URL Producción 
 define('SITE_URL', 'https://starpark.com.co/');
+// URL Local
+// define('SITE_URL', 'http://localhost/starpark_web/source/');
 //https://jgdigital.com.co/paginaweb2025/
 // Rutas del sitio
 define('ROOT_PATH', dirname(__DIR__) . '/');

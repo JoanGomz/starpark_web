@@ -142,12 +142,12 @@ include_once '../includes/head.php';
     <!-- contenedor principal con la imagen y formulario -->
     <main class="main-container-servicio">
         <section class="servicio-left">
-            <img src="../images/fotos/servicio_al_cliente/imagenes/informacion.png" alt="Información">
+            <img src="images/fotos/servicio_al_cliente/imagenes/informacion.webp" alt="Información">
         </section>
 
         <section class="servicio-right">
             <div class="service-form-container">
-                <img src="../images/fotos/servicio_al_cliente/imagenes/servicio_al_cliente.png">
+                <img src="images/fotos/servicio_al_cliente/imagenes/servicio_al_cliente.webp" alt="Servicio al cliente">
 
                 <form class="serviceForm" action="EmailSAC.php" method="post">
                     <div class="service-form-input">
@@ -229,7 +229,7 @@ include_once '../includes/head.php';
                         </div>
                     </div>
                     <div class="service-form-submit">
-                        <button type="submit"><img src="../images/fotos/servicio_al_cliente/imagenes/BOTON.png"
+                        <button type="submit"><img src="images/fotos/servicio_al_cliente/imagenes/BOTON.webp"
                                 alt="Boton de enviar"></button>
                     </div>
                 </form>
@@ -239,7 +239,7 @@ include_once '../includes/head.php';
 </div>
 <!-- Botones de whatsapp y dominick, lado derecho -->
 <div class="foot-service">
-    <img src="../images/fotos/Home/imagenes/Footer2.png" alt="">
+    <img src="images/fotos/Home/imagenes/Footer2.webp" alt="">
 </div>
 
 <?php if (isset($_GET['status'])): ?>

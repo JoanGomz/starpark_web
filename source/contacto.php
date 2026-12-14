@@ -145,22 +145,22 @@ include_once '../includes/head.php';
             <div class="info-container">
                 <!-- Estructura con imagen de monitor y texto superpuesto -->
                 <div class="monitor-container">
-                    <img src="../images/fotos/contactos/imagenes/dominic.png" alt="Personaje representate del parque">
+                    <img src="images/fotos/contactos/imagenes/dominic.webp" alt="Personaje representate del parque">
                     <div class="escribenos">
                         <h3>ESCRIBENOS AL SIGUIENTE NUMERO</h3>
-                        <img src="../images/fotos/contactos/imagenes/numero.png" alt="numero al que se puede escribir">
+                        <img src="images/fotos/contactos/imagenes/numero.webp" alt="numero al que se puede escribir">
                         <div class="redes-sociales-contacto">
                             <h3>O A NUESTRAS REDES</h3>
-                            <img src="../images/fotos/contactos/imagenes/redes.png" alt="redes sociales">
+                            <img src="images/fotos/contactos/imagenes/redes.webp" alt="redes sociales">
                             <div class="media-contacto">
                                 <a href="https://www.facebook.com/starparkco" target="_blank"><img
-                                        src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/facebook.png"
+                                        src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/facebook.webp"
                                         alt="Facebook"></a>
                                 <a href="https://www.instagram.com/starparkco/?hl=es-la" target="_blank"><img
-                                        src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/instagram.png"
+                                        src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/instagram.webp"
                                         alt="Instagram"></a>
                                 <a href="http://tiktok.com/@starparkco?lang=es" target="_blank"><img
-                                        src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/tiktok.png"
+                                        src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/tiktok.webp"
                                         alt="TikTok"></a>
                             </div>
                         </div>
@@ -171,7 +171,7 @@ include_once '../includes/head.php';
         </section>
 
         <section class="trabaja-con-nosotros">
-            <img class="contact-trabaja-banner" src="../images/fotos/contactos/imagenes/trabaja_con_nosotros.png"
+            <img class="contact-trabaja-banner" src="images/fotos/contactos/imagenes/trabaja_con_nosotros.webp"
                 alt="Trabaja con nosotros">
         </section>
 
@@ -277,7 +277,7 @@ include_once '../includes/head.php';
                         </div>
 
                         <button class="contact-register-btn" type="submit">
-                            <img src="images/fotos/contactos/imagenes/REGISTRAR.png" alt="Boton para registrarse">
+                            <img src="images/fotos/contactos/imagenes/REGISTRAR.webp" alt="Boton para registrarse">
                         </button>
                     </form>
                 </div>
@@ -319,7 +319,7 @@ include_once '../includes/head.php';
             </div>
         <?php endif; ?>
     </main>
-    <img class="footer-contact" src="../images/fotos/Home/imagenes/Footer2.png" alt="footer superior">
+    <img class="footer-contact" src="images/fotos/Home/imagenes/Footer2.webp" alt="footer superior">
 </div>
 <script>
     document.getElementById('archivo').addEventListener('change', function() {

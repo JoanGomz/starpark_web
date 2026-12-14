@@ -2,17 +2,17 @@
     <div class="footer-content">
         <div class="footer-column starpark-social">
             <div class="starpark-logo">
-                <img src="../images/fotos/Home/imagenes/star-pie.png" alt="">
+                <img src="<?php echo SITE_URL; ?>images/fotos/Home/imagenes/star-pie.webp" alt="">
             </div>
             <div class="redes-sociales">
                 <h3>Redes Sociales</h3>
                 <div class="iconos">
                     <a href="https://www.facebook.com/starparkco" target="_blank"><img
-                            src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/facebook.png" alt="Facebook"></a>
+                            src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/facebook.webp" alt="Facebook"></a>
                     <a href="https://www.instagram.com/starparkco/?hl=es-la" target="_blank"><img
-                            src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/instagram.png" alt="Instagram"></a>
+                            src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/instagram.webp" alt="Instagram"></a>
                     <a href="http://tiktok.com/@starparkco?lang=es" target="_blank"><img
-                            src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/tiktok.png" alt="TikTok"></a>
+                            src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/tiktok.webp" alt="TikTok"></a>
                 </div>
             </div>
         </div>

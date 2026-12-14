@@ -9,7 +9,7 @@ include_once '../includes/head.php';
     include_once '../includes/navbar.php';
     ?>
     <div class="main-title">
-        <img src="../images/fotos/quienes_somos/imagenes/quienes_somos.png" alt="Nuestra Empresa">
+        <img src="images/fotos/quienes_somos/imagenes/quienes_somos.webp" alt="Nuestra Empresa">
     </div>
     <div class="about-container">
 
@@ -17,7 +17,7 @@ include_once '../includes/head.php';
             <!-- Dominic animado -->
             <div class="dominic-container">
                 <div class="dominic">
-                    <img src="../images/fotos/quienes_somos/imagenes/dominic.png" alt="Star Park Mascota">
+                    <img src="images/fotos/quienes_somos/imagenes/dominic.webp" alt="Star Park Mascota">
                 </div>
             </div>
 
@@ -58,7 +58,7 @@ include_once '../includes/head.php';
                     <!-- Dominic animado -->
                     <div class="dominic-container dominic-mobile">
                         <div class="dominic">
-                            <img src="../images/fotos/quienes_somos/imagenes/dominic.png" alt="Star Park Mascota">
+                            <img src="images/fotos/quienes_somos/imagenes/dominic.webp" alt="Star Park Mascota">
                         </div>
                     </div>
                 </div>
@@ -68,7 +68,7 @@ include_once '../includes/head.php';
     </div>
 </div>
 <div class="footer-company">
-    <img src="../images/fotos/Home/imagenes/Footer2.png" alt="">
+    <img src="images/fotos/Home/imagenes/Footer2.webp" alt="">
 </div>
 <?php
 // Incluye el footer

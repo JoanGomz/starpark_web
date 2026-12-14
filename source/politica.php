@@ -10,7 +10,7 @@ include_once '../includes/head.php';
     ?>
     <div class="privacy-container">
         <div class="privacy-header">
-            <img src="../images/fotos/tratamiento_de_datos/imagenes/Mesa_de_trabajo.png" alt="Título principal">
+            <img src="images/fotos/tratamiento_de_datos/imagenes/Mesa_de_trabajo.webp" alt="Título principal">
         </div>
 
         <div class="privacy-content">
@@ -144,7 +144,7 @@ include_once '../includes/head.php';
         </div>
     </div>
     <div class="foot-policy">
-    <img src="../images/fotos/Home/imagenes/Footer2.png" alt="">
+    <img src="images/fotos/Home/imagenes/Footer2.webp" alt="">
     </div>
 </div>
 <!-- Botones de whatsapp y dominick, lado derecho -->

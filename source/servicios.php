@@ -8,9 +8,9 @@ $whatsapp_link_especial = "https://wa.me/573107744480";
 $fotos = [
 
     'galeria' => [
-        '../images/fotos/servicios/imagenes/FiestasInfantiles.png',
-        '../images/fotos/servicios/imagenes/FiestasColegios.png',
-        '../images/fotos/servicios/imagenes/EventosEmpresariales.png',
+        'images/fotos/servicios/imagenes/FiestasInfantiles.webp',
+        'images/fotos/servicios/imagenes/FiestasColegios.webp',
+        'images/fotos/servicios/imagenes/EventosEmpresariales.webp',
 
     ],
 ]
@@ -57,18 +57,18 @@ $fotos = [
         <div class="cta-section-service">
             
             <a href='<?php echo $whatsapp_link ?>' target="_blank">
-                <img src="../images/fotos/servicios/imagenes/boton-cotizar.png" alt="cotizar fiesta"></a>
+                <img src="images/fotos/servicios/imagenes/boton-cotizar.webp" alt="cotizar fiesta"></a>
         </div>
         <div class="cta-section-service1">
-            <img src="../images/fotos/servicios/imagenes/text_cotizar.png" alt="cotizar fiesta">
+            <img src="images/fotos/servicios/imagenes/text_cotizar.webp" alt="cotizar fiesta">
         </div>
         <div class="cta-section-service2">
-            <img src="../images/fotos/servicios/imagenes/fondo.png" alt="cotizar fiesta">
+            <img src="images/fotos/servicios/imagenes/fondo.webp" alt="cotizar fiesta">
         </div>
         </div>
     </article>
     <div class="service-foot">
-        <img src="../images/fotos/Home/imagenes/Footer2.png" alt="">
+        <img src="images/fotos/Home/imagenes/Footer2.webp" alt="">
     </div>
 </main>
 

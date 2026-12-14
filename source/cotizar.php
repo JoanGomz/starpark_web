@@ -23,19 +23,19 @@ include_once '../includes/head.php';
                         <label class="service-option">
                             <input type="radio" name="tipo_evento" value="colegios">
                             <span class="option-content">
-                                <img src="../images/fotos/servicios/imagenes/FiestasColegios.png" alt="Cotizar evento Colegios">
+                                <img src="images/fotos/servicios/imagenes/FiestasColegios.webp" alt="Cotizar evento Colegios">
                             </span>
                         </label>
                         <label class="service-option">
                             <input type="radio" name="tipo_evento" value="empresarial">
                             <span class="option-content">
-                                <img src="../images/fotos/servicios/imagenes/EventosEmpresariales.png" alt="Cotizar evento Empresarial">
+                                <img src="images/fotos/servicios/imagenes/EventosEmpresariales.webp" alt="Cotizar evento Empresarial">
                             </span>
                         </label>
                         <label class="service-option">
                             <input type="radio" name="tipo_evento" value="infantil">
                             <span class="option-content">
-                                <img src="../images/fotos/servicios/imagenes/FiestasInfantiles.png" alt="Infantil">
+                                <img src="images/fotos/servicios/imagenes/FiestasInfantiles.webp" alt="Infantil">
                             </span>
                         </label>
                     </div>
@@ -100,7 +100,7 @@ include_once '../includes/head.php';
         </div>
     </div>
     <div class="service-foot">
-        <img src="../images/fotos/Home/imagenes/Footer2.png" alt="">
+        <img src="images/fotos/Home/imagenes/Footer2.webp" alt="">
     </div>
 </main>
 <!-- Botones de whatsapp y dominick, lado derecho -->

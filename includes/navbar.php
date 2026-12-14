@@ -1,7 +1,7 @@
 <!-- Barra de navegacion para los parques -->
 <nav class="navigation-container">
     <a href="<?php echo SITE_URL; ?>index.php" class="logo-link">
-        <img class="logo-star-park" src="<?php echo SITE_URL; ?>images/fotos/Parques/botones/starpark.png"
+        <img class="logo-star-park" src="<?php echo SITE_URL; ?>images/fotos/Parques/botones/starpark.webp"
             alt="LogoStarPark">
     </a>
     <div class="opciones">
@@ -15,11 +15,11 @@
                 href="<?php echo SITE_URL; ?>promociones.php">PROMOCIONES</a></h3>
         <div class=" media">
             <a href="https://www.facebook.com/starparkco" target="_blank"><img
-                    src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/facebook.png" alt="Facebook"></a>
+                    src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/facebook.webp" alt="Facebook"></a>
             <a href="https://www.instagram.com/starparkco/?hl=es-la" target="_blank"><img
-                    src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/instagram.png" alt="Instagram"></a>
+                    src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/instagram.webp" alt="Instagram"></a>
             <a href="http://tiktok.com/@starparkco?lang=es" target="_blank"><img
-                    src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/tiktok.png" alt="TikTok"></a>
+                    src="<?php echo SITE_URL; ?>images/fotos/Home/Botones/tiktok.webp" alt="TikTok"></a>
         </div>
     </div>
     <div class="hamburger-menu">

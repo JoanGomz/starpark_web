@@ -16,7 +16,7 @@ body {
 	padding: 0;
 	box-sizing: border-box;
 	font-family: "Poppins", sans-serif;
-	background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp")
+	background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp")
 }
 
 .opciones {
@@ -112,7 +112,7 @@ body {
 .navigation-container {
 	width: 100%;
 	height: 10rem;
-	background-image: url("../images/fotos/Parques/imagenes/parte_superior.png");
+	background-image: url("images/fotos/Parques/imagenes/parte_superior.webp");
 	background-size: 100% 100%;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -208,7 +208,7 @@ body {
 .footer {
 	font-family: Arial, sans-serif;
 	width: 100%;
-	background-image: url("../images/fotos/Home/imagenes/BACK_PIE.png");
+	background-image: url("images/fotos/Home/imagenes/BACK_PIE.webp");
 	background-size: cover;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -1193,7 +1193,7 @@ body {
 }
 
 .blog-space-background {
-	background-image: url("../images/fotos/blog/imagenes/fondo.png");
+	background-image: url("images/fotos/blog/imagenes/fondo.webp");
 	background-size: 100% 100%;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -1317,7 +1317,7 @@ body {
 }
 
 .contact-space-background {
-	background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
+	background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp");
 	background-size: 100% 100%;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -2544,7 +2544,7 @@ body {
 }
 
 .cotizar-space-background {
-	background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
+	background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp");
 	background-size: 100% 100%;
 	background-position: top;
 	background-repeat: no-repeat;
@@ -2812,7 +2812,7 @@ body {
 }
 
 .nempresa-space-background {
-background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
+background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp");
 	background-size: 100% 100%;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -3034,7 +3034,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 }
 
 .body {
-	background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp")
+	background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp")
 }
 
 .fondo-header {
@@ -3069,7 +3069,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 	z-index: 1;
 	width: 100%;
 	height: 76rem;
-	background-image: url("../images/fotos/Home/imagenes/centro_de_control.png");
+	background-image: url("images/fotos/Home/imagenes/centro_de_control.webp");
 	background-repeat: no-repeat;
 	background-size: 100% 100%;
 	object-position: center;
@@ -3166,7 +3166,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 }
 
 .carousel-container {
-background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
+background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp");
 	margin-top: 0;
 	padding-bottom: 5rem;
 	height: 100%;
@@ -3740,7 +3740,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 		width: 120%;
 		height: 44rem;
 		left: -9rem;
-		background-image: url("../images/fotos/Home/imagenes/centro_de_control.png");
+		background-image: url("images/fotos/Home/imagenes/centro_de_control.webp");
 		background-repeat: no-repeat;
 		background-size: 107% 114%;
 		object-position: center
@@ -3841,7 +3841,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 	.carousel-container {
 		width: 100%;
 		height: 75rem;
-		background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
+		background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp");
 		background-size: 100% 100%;
 		background-position: center;
 		background-repeat: no-repeat;
@@ -4201,7 +4201,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 }
 
 .info-parques-floor {
-background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
+background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp");
 	background-size: 100% 100%;
 	background-repeat: no-repeat
 }
@@ -5265,7 +5265,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 	width: 100%;
 	height: 300vh;
 	overflow: hidden;
-	background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
+	background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp");
 	background-position: center;
 	background-repeat: no-repeat;
 	display: flex;
@@ -6469,7 +6469,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 }
 
 .servicio-space-background {
-	background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
+	background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp");
 	background-size: cover;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -6718,7 +6718,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 	height: 0vh;
 	position: relative;
 	top: -2rem;
-	background-image: url("../images/fotos/Home/imagenes/BACK_PIE.png")
+	background-image: url("images/fotos/Home/imagenes/BACK_PIE.webp")
 }
 
 .foot-service img {
@@ -6934,7 +6934,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 }
 
 .servicios-space-background {
-	background-image: url("../images/fotos/servicios/imagenes/suelo.png");
+	background-image: url("images/fotos/servicios/imagenes/suelo.webp");
 	background-size: cover;
 	background-position: center;
 	background-repeat: repeat-y;
@@ -7560,7 +7560,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 }
 
 .pregfrecuentes-background {
-    background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
+    background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp");
 	background-size: 100% 100%;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -7772,7 +7772,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 }
 
 .politica-space-background {
-	background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
+	background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp");
 	background-size: cover;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -8071,7 +8071,7 @@ background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
 }
 
 .promociones-space-background {
-    background-image: url("../images/fotos/Home/imagenes/BACKGROUND.webp");
+    background-image: url("images/fotos/Home/imagenes/BACKGROUND.webp");
 	background-size: cover;
 	background-position: center;
 	background-repeat: repeat-y;

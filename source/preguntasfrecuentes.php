@@ -10,7 +10,7 @@ include_once '../includes/head.php';
     ?>
     <div class="cta-section">
         <div class="preguntas-frecuentes-container">
-            <img src="../images/fotos/preguntas_frecuentes/imagenes/preguntas_frecuentes.png"
+            <img src="images/fotos/preguntas_frecuentes/imagenes/preguntas_frecuentes.webp"
                 alt="Preguntas frecuentes">
         </div>
         <div class="faq-container">
@@ -237,7 +237,7 @@ include_once '../includes/head.php';
 
     </div>
     <div class="footersup">
-        <img src="../images/fotos/Home/imagenes/Footer2.png" alt="">
+        <img src="images/fotos/Home/imagenes/Footer2.webp" alt="">
     </div>
 </div>
 <!-- Botones de whatsapp y dominick, lado derecho -->
