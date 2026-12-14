@@ -56,7 +56,7 @@
                             stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
                         <circle cx="12" cy="15" r="1" fill="#ffffff"></circle>
                     </g>
-                </svg>Servicios</a></li>
+                </svg>Fiestas</a></li>
         <li class="direeciones"><a class="desktop-nav-header" href="<?php echo SITE_URL; ?>contacto.php"><svg
                     xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
                     <path fill="#ffffff"
