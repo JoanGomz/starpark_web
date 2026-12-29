@@ -5,11 +5,10 @@ $use_carouselParque = true; // Se eliminó la duplicación
 include_once '../includes/head.php';
 
 $medios_promociones = [
-    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1795793199_VARIOS.jpg',
-    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1795793218_SUPER-DIVERSION.jpg',
-    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1795793237_PORTAL-MAGICO.jpg',
-    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1795793271_GORRO-NAVIDE%C3%91O.jpg',
-    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1795793290_GARRA.jpg',
+    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1798580566_IM1.webp',
+    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1798580581_IM2.webp',
+    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1798580598_IM3.webp',
+    'https://bucketmarketingstarpark.s3.amazonaws.com/chat-files/1798580623_IM4.webp',
 ];
 ?>
 <style>
